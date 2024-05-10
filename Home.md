@@ -1,3 +1,1 @@
-Welcome to the CenMAP wiki!
-
-# Background
+Welcome to the `CenMAP` wiki!
